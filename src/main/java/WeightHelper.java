@@ -27,7 +27,6 @@ public class WeightHelper {
         return "Obese";
     }
 
-    // Backward-compatible alias if older code/tests use the shorter name.
     public String getCategory(double heightCm, double weightKg) {
         return getBMICategory(heightCm, weightKg);
     }
